@@ -23,7 +23,7 @@ ZORET is a market research platform for exploring crypto, decentralised exchange
 ## Current application
 
 - **Lovable editor:** https://lovable.dev/projects/f06a5ea1-0304-4722-b87f-d76bcd0fec8a
-- **Preview:** https://id-preview--f06a5ea1-0304-4722-b87f-d76bcd0fec8a.lovable.app
+- **Preview / published dashboard:** https://zoret.lovable.app/
 - **Project name:** Zoret
 - **Current audited source revision:** `b1eaaa9d5afd81410995001dac54ffc2116e0d00`
 
